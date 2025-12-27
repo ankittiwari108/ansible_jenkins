@@ -1,0 +1,5 @@
+[all:vars]
+ansible_ssh_common_args='-o StrictHostKeyChecking=no'
+
+[all]
+test ansible_ssh_host=13.233.121.117 ansible_ssh_port=22 ansible_user=mims
